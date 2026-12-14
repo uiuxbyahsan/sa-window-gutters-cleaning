@@ -64,11 +64,22 @@
   .hero-rev .stars{color:#f5a623;letter-spacing:1px}
   .hero-rev b{color:var(--ink)}
   .hero-media{position:relative}
-  .hero-media .card{background:#fff;border:1px solid var(--line);border-radius:var(--rad-lg);box-shadow:var(--shadow);padding:1.8rem;display:flex;flex-direction:column;gap:1rem}
-  .hero-media .hc{display:flex;gap:1rem;align-items:center;padding:1rem;border-radius:14px;background:var(--sky);border:1px solid var(--line2)}
-  .hero-media .hc .ic{flex:none;width:48px;height:48px;border-radius:12px;background:#fff;border:1px solid var(--line);display:flex;align-items:center;justify-content:center;color:var(--blue)}
-  .hero-media .hc b{display:block;font-weight:700}
-  .hero-media .hc span{font-size:.86rem;color:var(--muted)}
+  .hero-media .card{background:#fff;border:1px solid var(--line);border-radius:var(--rad-lg);box-shadow:var(--shadow);overflow:hidden}
+  .hm-photo{position:relative;height:200px;overflow:hidden}
+  .hm-photo img{width:100%;height:100%;object-fit:cover}
+  .hm-photo::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(15,35,56,.35),transparent 55%)}
+  .hm-badge{position:absolute;right:16px;top:16px;z-index:2;width:84px;height:84px;border-radius:50%;background:linear-gradient(135deg,var(--green),var(--green-d));color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;box-shadow:0 14px 28px -14px rgba(16,35,56,.5);border:3px solid #fff}
+  .hm-badge b{font-weight:800;font-size:1.3rem;line-height:1}
+  .hm-badge span{font-size:.54rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;margin-top:1px}
+  .hm-body{padding:1.5rem 1.6rem 1.7rem}
+  .hm-score{display:flex;align-items:center;gap:.7rem;padding-bottom:1.1rem;margin-bottom:1.1rem;border-bottom:1px solid var(--line2)}
+  .hm-score .stars{color:#f5a623;font-size:1.2rem;letter-spacing:1px}
+  .hm-score b{font-weight:800;font-size:1.05rem}
+  .hm-score span{font-size:.84rem;color:var(--muted)}
+  .hero-media .hc{display:flex;gap:.9rem;align-items:center;padding:.6rem 0}
+  .hero-media .hc .ic{flex:none;width:44px;height:44px;border-radius:12px;background:var(--sky);border:1px solid var(--line2);display:flex;align-items:center;justify-content:center;color:var(--blue)}
+  .hero-media .hc b{display:block;font-weight:700;font-size:.95rem}
+  .hero-media .hc span{font-size:.84rem;color:var(--muted)}
 
   .trust{background:var(--blue);color:#fff}
   .trust .wrap{display:flex;justify-content:center;gap:2.6rem;flex-wrap:wrap;padding:1.2rem 0}
@@ -224,9 +235,15 @@
       </div>
       <div class="hero-media reveal">
         <div class="card">
-          <div class="hc"><div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="4" y="3" width="16" height="18" rx="1"/><path d="M12 3v18M4 12h16"/></svg></div><div><b>Window Cleaning</b><span>Spotless, streak-free, inside &amp; out</span></div></div>
-          <div class="hc"><div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 7h18M5 7v4a7 7 0 0 0 14 0V7M12 18v3"/></svg></div><div><b>Gutter Cleaning</b><span>Cleared with our GutterSucker system</span></div></div>
-          <div class="hc"><div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2l2.4 5 5.6.5-4.3 3.7 1.3 5.5L12 19l-5 2.7 1.3-5.5L4 12.5l5.6-.5z"/></svg></div><div><b>13+ years local</b><span>Trusted across Teesside since 2012</span></div></div>
+          <div class="hm-photo">
+            <div class="hm-badge"><b>2012</b><span>Est.</span></div>
+            <img src="assets/w5.jpg" alt="SA cleaning a gutter run along a Teesside roofline" fetchpriority="high">
+          </div>
+          <div class="hm-body">
+            <div class="hm-score"><span class="stars">★★★★★</span><div><b>100% recommended</b><br><span>35 verified reviews</span></div></div>
+            <div class="hc"><div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="4" y="3" width="16" height="18" rx="1"/><path d="M12 3v18M4 12h16"/></svg></div><div><b>Window Cleaning</b><span>Spotless, streak-free, inside &amp; out</span></div></div>
+            <div class="hc"><div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 7h18M5 7v4a7 7 0 0 0 14 0V7M12 18v3"/></svg></div><div><b>Gutter Cleaning</b><span>Cleared with our GutterSucker system</span></div></div>
+          </div>
         </div>
       </div>
     </div>

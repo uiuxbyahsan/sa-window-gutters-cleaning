@@ -1,0 +1,446 @@
+<!DOCTYPE html>
+<html lang="en-GB" class="no-js">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>SA Window &amp; Gutters Cleaning — Ingleby Barwick, Teesside</title>
+<meta name="description" content="SA Window &amp; Gutters Cleaning — professional window and gutter cleaning in Ingleby Barwick and across Teesside. Established 2012, 100% recommended. Build your booking and get a quote online." />
+<meta name="theme-color" content="#0f6fb8" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+<style>
+  :root{
+    --sky:#eef6fc; --sky2:#dcecf8; --paper:#ffffff; --ink:#0f2338; --ink2:#3f5873;
+    --blue:#0f6fb8; --blue-d:#0b5590; --green:#2fb24c; --green-d:#249a3f; --aqua:#38bdf0;
+    --muted:#5e748c; --muted2:#8699ad; --line:#dde8f1; --line2:#eef4f9;
+    --rad:16px; --rad-lg:24px; --max:1180px; --shadow:0 24px 50px -28px rgba(15,111,184,.35);
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+  body{background:var(--sky);color:var(--ink);font-family:"Plus Jakarta Sans",system-ui,sans-serif;line-height:1.65;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+  h1,h2,h3,h4{font-weight:800;line-height:1.08;letter-spacing:-.02em}
+  a{color:inherit;text-decoration:none}
+  img{max-width:100%;display:block}
+  .wrap{max-width:var(--max);margin:0 auto;padding:0 clamp(20px,5vw,40px)}
+  .kicker{font-weight:700;font-size:.74rem;letter-spacing:.18em;text-transform:uppercase;color:var(--blue)}
+
+  .btn{display:inline-flex;align-items:center;gap:.5em;font-weight:700;font-size:.92rem;padding:.9em 1.7em;border-radius:999px;cursor:pointer;border:1px solid transparent;transition:transform .25s cubic-bezier(.2,.8,.2,1),background .25s,box-shadow .25s}
+  .btn-green{background:linear-gradient(135deg,var(--green),var(--green-d));color:#fff;box-shadow:0 12px 24px -16px rgba(16,35,56,.5)}
+  .btn-green:hover{transform:translateY(-3px);box-shadow:0 18px 32px -16px rgba(16,35,56,.55)}
+  .btn-blue{background:var(--blue);color:#fff}
+  .btn-blue:hover{background:var(--blue-d);transform:translateY(-3px)}
+  .btn-ghost{background:#fff;color:var(--blue);border-color:var(--line)}
+  .btn-ghost:hover{background:var(--sky2);transform:translateY(-3px)}
+
+  .brand{display:flex;align-items:center;gap:.6rem}
+  .brand .logo{width:40px;height:40px;border-radius:11px;background:linear-gradient(135deg,var(--blue),var(--aqua));display:flex;align-items:center;justify-content:center;color:#fff}
+  .brand .bt{display:flex;flex-direction:column;line-height:1.05}
+  .brand .bt b{font-weight:800;font-size:1.02rem;letter-spacing:-.01em}
+  .brand .bt span{font-size:.58rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+
+  header.nav{position:sticky;top:0;z-index:60;background:rgba(238,246,252,.85);backdrop-filter:blur(14px);border-bottom:1px solid transparent;transition:border-color .3s,background .3s}
+  header.nav.scrolled{border-color:var(--line);background:rgba(255,255,255,.92)}
+  .nav-in{display:flex;align-items:center;justify-content:space-between;height:76px}
+  nav.links{display:flex;gap:2rem;align-items:center}
+  nav.links a{font-size:.9rem;color:var(--ink2);font-weight:600;transition:color .2s}
+  nav.links a:hover{color:var(--blue)}
+  .nav-cta{display:flex;align-items:center;gap:1rem}
+  .nav-phone{font-weight:700;font-size:.9rem;display:flex;align-items:center;gap:.4rem;color:var(--blue)}
+  .burger{display:none;background:#fff;border:1px solid var(--line);border-radius:10px;width:44px;height:44px;cursor:pointer;color:var(--ink);align-items:center;justify-content:center}
+  @media(max-width:940px){nav.links{display:none}.nav-phone span{display:none}.burger{display:flex}}
+
+  .hero{position:relative;padding:clamp(60px,8vw,96px) 0 clamp(50px,7vw,80px);overflow:hidden}
+  .hero::before{content:"";position:absolute;top:-30%;right:-10%;width:60vw;height:60vw;max-width:720px;max-height:720px;background:radial-gradient(circle,rgba(56,189,240,.22),transparent 65%);z-index:0}
+  .hero-grid{position:relative;z-index:1;display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(2rem,5vw,4rem);align-items:center}
+  @media(max-width:880px){.hero-grid{grid-template-columns:1fr;gap:2.5rem}}
+  .hero h1{font-size:clamp(2.5rem,5.6vw,4.4rem);margin:1rem 0 1.1rem}
+  .hero h1 em{font-style:normal;color:var(--blue)}
+  .hero p.lead{font-size:clamp(1.05rem,2vw,1.2rem);color:var(--ink2);max-width:46ch;margin-bottom:2rem}
+  .hero-cta{display:flex;gap:.9rem;flex-wrap:wrap;align-items:center}
+  .hero-rev{display:flex;align-items:center;gap:.7rem;margin-top:2rem;font-size:.9rem;color:var(--ink2)}
+  .hero-rev .stars{color:#f5a623;letter-spacing:1px}
+  .hero-rev b{color:var(--ink)}
+  .hero-media{position:relative}
+  .hero-media .card{background:#fff;border:1px solid var(--line);border-radius:var(--rad-lg);box-shadow:var(--shadow);padding:1.8rem;display:flex;flex-direction:column;gap:1rem}
+  .hero-media .hc{display:flex;gap:1rem;align-items:center;padding:1rem;border-radius:14px;background:var(--sky);border:1px solid var(--line2)}
+  .hero-media .hc .ic{flex:none;width:48px;height:48px;border-radius:12px;background:#fff;border:1px solid var(--line);display:flex;align-items:center;justify-content:center;color:var(--blue)}
+  .hero-media .hc b{display:block;font-weight:700}
+  .hero-media .hc span{font-size:.86rem;color:var(--muted)}
+
+  .trust{background:var(--blue);color:#fff}
+  .trust .wrap{display:flex;justify-content:center;gap:2.6rem;flex-wrap:wrap;padding:1.2rem 0}
+  .trust .ti{display:flex;align-items:center;gap:.6rem;font-size:.88rem}
+  .trust .ti svg{color:#bfe8c9}
+
+  section{padding:clamp(66px,8vw,110px) 0}
+  .sec-head{max-width:640px;margin:0 auto 3rem;text-align:center}
+  .sec-head.left{margin:0 0 2.6rem;text-align:left}
+  .sec-head h2{font-size:clamp(2rem,4.6vw,3.2rem);margin:.7rem 0 1rem}
+  .sec-head p{color:var(--ink2);font-size:1.05rem}
+
+  .svc-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:1.2rem}
+  .svc{background:var(--paper);border:1px solid var(--line);border-radius:var(--rad-lg);padding:2rem 1.8rem;transition:transform .35s,box-shadow .35s}
+  .svc:hover{transform:translateY(-6px);box-shadow:var(--shadow)}
+  .svc .ic{width:54px;height:54px;border-radius:14px;background:var(--sky2);display:flex;align-items:center;justify-content:center;margin-bottom:1.1rem;color:var(--blue)}
+  .svc h3{font-size:1.3rem;margin-bottom:.4rem}
+  .svc p{color:var(--ink2);font-size:.93rem}
+
+  /* booking builder */
+  .book{background:linear-gradient(180deg,var(--sky2),var(--sky))}
+  .bb-card{background:#fff;border:1px solid var(--line);border-radius:var(--rad-lg);box-shadow:var(--shadow);padding:clamp(1.8rem,3.4vw,2.8rem);max-width:860px;margin:0 auto}
+  .bb-step{margin-bottom:1.7rem}
+  .bb-step .lbl{font-weight:700;font-size:.74rem;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin-bottom:.8rem;display:flex;align-items:center;gap:.5rem}
+  .bb-step .lbl i{width:22px;height:22px;border-radius:50%;background:var(--sky2);color:var(--blue);font-style:normal;font-size:.72rem;display:flex;align-items:center;justify-content:center;font-weight:700}
+  .opts{display:grid;grid-template-columns:repeat(3,1fr);gap:.6rem}
+  @media(max-width:560px){.opts{grid-template-columns:1fr 1fr}}
+  .opts.four{grid-template-columns:repeat(4,1fr)}
+  @media(max-width:620px){.opts.four{grid-template-columns:1fr 1fr}}
+  .opt{position:relative}
+  .opt input{position:absolute;opacity:0;inset:0;cursor:pointer}
+  .opt label{display:block;cursor:pointer;border:1px solid var(--line);border-radius:13px;padding:.85rem .6rem;text-align:center;transition:all .2s;background:var(--sky);font-weight:600;font-size:.92rem}
+  .opt input:checked + label{border-color:var(--green);background:#e7f7ec;box-shadow:0 0 0 1px var(--green) inset;color:var(--green-d)}
+  .opt input:focus-visible + label{outline:2px solid var(--green);outline-offset:2px}
+  .bb-out{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:1.2rem 1.4rem;border-radius:14px;background:var(--sky);border:1px dashed var(--line);margin-top:.5rem;flex-wrap:wrap}
+  .bb-out p{font-size:.95rem;color:var(--ink);font-weight:500}
+  .bb-out p b{color:var(--blue)}
+  .bb-card .btn{margin-top:1.3rem;width:100%;justify-content:center}
+
+  /* gallery */
+  .gal{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem}
+  @media(max-width:720px){.gal{grid-template-columns:1fr 1fr}}
+  .gal figure{border-radius:var(--rad);overflow:hidden;aspect-ratio:1;background:var(--sky2);border:1px solid var(--line)}
+  .gal img{width:100%;height:100%;object-fit:cover;transition:transform .6s cubic-bezier(.2,.8,.2,1)}
+  .gal figure:hover img{transform:scale(1.07)}
+
+  /* gutter feature */
+  .feature{background:var(--paper);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+  .feat-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(2rem,5vw,4rem);align-items:center}
+  @media(max-width:860px){.feat-grid{grid-template-columns:1fr}}
+  .feat-img{border-radius:var(--rad-lg);overflow:hidden;border:1px solid var(--line);background:#111}
+  .feat-img img{width:100%;height:auto;display:block}
+  .feature h2{font-size:clamp(1.9rem,4vw,2.8rem);margin:.6rem 0 1rem}
+  .feature p{color:var(--ink2);margin-bottom:1rem}
+  .feature ul{list-style:none;display:flex;flex-direction:column;gap:.8rem;margin-top:1.2rem}
+  .feature li{display:flex;gap:.7rem;align-items:center;font-size:.96rem}
+  .feature li svg{color:var(--green);flex:none}
+
+  /* contact */
+  .contact{background:var(--ink);color:#dce8f3}
+  .contact .kicker{color:var(--aqua)}
+  .contact h2{color:#fff;font-size:clamp(2rem,4.4vw,3rem)}
+  .c-grid{display:grid;grid-template-columns:1fr 1fr;gap:3rem}
+  @media(max-width:860px){.c-grid{grid-template-columns:1fr}}
+  .fld{margin-bottom:1rem}
+  .fld label{display:block;font-size:.76rem;letter-spacing:.08em;text-transform:uppercase;color:var(--aqua);margin-bottom:.4rem;font-weight:700}
+  .fld input,.fld select,.fld textarea{width:100%;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.15);border-radius:12px;padding:.85rem 1rem;color:#eaf3fb;font-family:inherit;font-size:.95rem;transition:border-color .2s}
+  .fld input::placeholder,.fld textarea::placeholder{color:rgba(220,232,243,.4)}
+  .fld input:focus,.fld select:focus,.fld textarea:focus{outline:none;border-color:var(--aqua)}
+  .fld select{appearance:none;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8'%3E%3Cpath d='M1 1l5 5 5-5' stroke='%2338bdf0' stroke-width='1.6' fill='none'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 1rem center}
+  .fld select option{color:#0f2338}
+  .row2{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
+  @media(max-width:520px){.row2{grid-template-columns:1fr}}
+  .formnote{display:none;background:rgba(56,189,240,.12);border:1px solid var(--aqua);border-radius:12px;padding:1rem;color:var(--aqua);font-size:.9rem;margin-bottom:1rem}
+  .formnote.on{display:block}
+  .c-info .ci{display:flex;gap:1rem;align-items:flex-start;margin-bottom:1.4rem}
+  .c-info .ci .ic{flex:none;width:46px;height:46px;border-radius:13px;background:rgba(56,189,240,.14);color:var(--aqua);display:flex;align-items:center;justify-content:center}
+  .c-info .ci b{display:block;font-weight:700;font-size:.9rem;margin-bottom:.15rem;color:#fff}
+  .c-info .ci a,.c-info .ci span{color:rgba(220,232,243,.8);font-size:.92rem}
+  .c-info .ci a:hover{color:var(--aqua)}
+
+  footer{background:#0a1a2b;color:rgba(220,232,243,.66);padding:3rem 0 2rem}
+  .f-top{display:flex;justify-content:space-between;gap:2rem;flex-wrap:wrap;margin-bottom:2rem}
+  .f-top .brand .bt b{color:#fff}
+  .f-top p{max-width:32ch;margin-top:.8rem;font-size:.9rem}
+  .f-cols{display:flex;gap:3rem;flex-wrap:wrap}
+  .f-col h5{font-weight:700;font-size:.74rem;letter-spacing:.12em;text-transform:uppercase;color:var(--aqua);margin-bottom:.9rem}
+  .f-col a,.f-col span{display:block;color:rgba(220,232,243,.66);font-size:.9rem;margin-bottom:.5rem}
+  .f-col a:hover{color:#fff}
+  .f-bottom{border-top:1px solid rgba(220,232,243,.12);padding-top:1.5rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.8rem}
+
+  .reveal{opacity:0;transform:translateY(24px);transition:opacity .7s cubic-bezier(.2,.8,.2,1),transform .7s cubic-bezier(.2,.8,.2,1)}
+  .reveal.in{opacity:1;transform:none}
+  .no-js .reveal{opacity:1;transform:none}
+
+  .msheet{position:fixed;inset:0;z-index:70;background:#fff;display:none;flex-direction:column;padding:2rem clamp(20px,6vw,40px)}
+  .msheet.on{display:flex}
+  .msheet .mtop{display:flex;justify-content:space-between;align-items:center;height:60px}
+  .msheet nav{display:flex;flex-direction:column;gap:.2rem;margin-top:2rem}
+  .msheet nav a{font-weight:800;font-size:1.6rem;padding:.6rem 0;border-bottom:1px solid var(--line2)}
+  .mclose{background:#fff;border:1px solid var(--line);border-radius:10px;width:44px;height:44px;color:var(--ink);cursor:pointer}
+</style>
+</head>
+<body>
+<script>document.documentElement.classList.remove('no-js');</script>
+
+<header class="nav" id="nav">
+  <div class="wrap nav-in">
+    <a href="#top" class="brand" aria-label="SA Window & Gutters Cleaning — home">
+      <span class="logo"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="4" y="3" width="16" height="18" rx="1"/><path d="M12 3v18M4 12h16"/></svg></span>
+      <span class="bt"><b>SA Window &amp; Gutters</b><span>Cleaning · Est. 2012</span></span>
+    </a>
+    <nav class="links">
+      <a href="#services">Services</a>
+      <a href="#booking">Get a Quote</a>
+      <a href="#gutters">Gutter Cleaning</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <div class="nav-cta">
+      <a class="nav-phone" href="tel:+447377354922"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.9.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg><span>07377 354922</span></a>
+      <a href="#booking" class="btn btn-green">Get a quote</a>
+      <button class="burger" id="burger" aria-label="Open menu"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button>
+    </div>
+  </div>
+</header>
+
+<div class="msheet" id="msheet">
+  <div class="mtop"><span class="brand"><span class="bt"><b>SA Window &amp; Gutters</b></span></span><button class="mclose" id="mclose" aria-label="Close">✕</button></div>
+  <nav>
+    <a href="#services" class="mlink">Services</a>
+    <a href="#booking" class="mlink">Get a Quote</a>
+    <a href="#gutters" class="mlink">Gutter Cleaning</a>
+    <a href="#contact" class="mlink">Contact</a>
+    <a href="tel:+447377354922" class="mlink" style="color:var(--blue)">07377 354922</a>
+  </nav>
+</div>
+
+<main id="top">
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="kicker reveal">Ingleby Barwick · Teesside</span>
+        <h1 class="reveal">Crystal-clear windows. <em>Clog-free</em> gutters.</h1>
+        <p class="lead reveal">Professional window and gutter cleaning across Ingleby Barwick and Teesside — established in 2012 and built on quality work and a round of happy, repeat customers.</p>
+        <div class="hero-cta reveal">
+          <a href="#booking" class="btn btn-green">Build your booking →</a>
+          <a href="tel:+447377354922" class="btn btn-ghost">Call us</a>
+        </div>
+        <div class="hero-rev reveal">
+          <span class="stars">★★★★★</span>
+          <span><b>100% recommended</b> · 35 reviews</span>
+        </div>
+      </div>
+      <div class="hero-media reveal">
+        <div class="card">
+          <div class="hc"><div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="4" y="3" width="16" height="18" rx="1"/><path d="M12 3v18M4 12h16"/></svg></div><div><b>Window Cleaning</b><span>Spotless, streak-free, inside &amp; out</span></div></div>
+          <div class="hc"><div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 7h18M5 7v4a7 7 0 0 0 14 0V7M12 18v3"/></svg></div><div><b>Gutter Cleaning</b><span>Cleared with our GutterSucker system</span></div></div>
+          <div class="hc"><div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2l2.4 5 5.6.5-4.3 3.7 1.3 5.5L12 19l-5 2.7 1.3-5.5L4 12.5l5.6-.5z"/></svg></div><div><b>13+ years local</b><span>Trusted across Teesside since 2012</span></div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="trust">
+    <div class="wrap">
+      <div class="ti"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6L9 17l-5-5"/></svg> Established 2012</div>
+      <div class="ti"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2l2.4 5 5.6.5-4.3 3.7 1.3 5.5L12 19l-5 2.7 1.3-5.5L4 12.5l5.6-.5z"/></svg> 100% recommended · 35 reviews</div>
+      <div class="ti"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6L9 17l-5-5"/></svg> Reliable, regular rounds</div>
+    </div>
+  </div>
+
+  <!-- SERVICES -->
+  <section id="services">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="kicker">Our services</span>
+        <h2>Two jobs, one reliable local team.</h2>
+        <p>Whether it's a one-off clear-out or a regular round, we keep your home looking its best from the glass to the gutters.</p>
+      </div>
+      <div class="svc-grid">
+        <article class="svc reveal">
+          <div class="ic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="4" y="3" width="16" height="18" rx="1"/><path d="M12 3v18M4 12h16"/></svg></div>
+          <h3>Window Cleaning</h3>
+          <p>Streak-free frames, sills and glass using pure-water poles — a consistent, reliable round you can set your clock by.</p>
+        </article>
+        <article class="svc reveal">
+          <div class="ic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 7h18M5 7v4a7 7 0 0 0 14 0V7M12 18v3"/></svg></div>
+          <h3>Gutter Cleaning</h3>
+          <p>Blocked gutters cleared from the ground with our GutterSucker vacuum system — no ladders, no mess, no fuss.</p>
+        </article>
+        <article class="svc reveal">
+          <div class="ic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 20h16M6 20V10l6-5 6 5v10M9 20v-5h6v5"/></svg></div>
+          <h3>Fascias &amp; Soffits</h3>
+          <p>Brighten up grubby fascias, soffits and uPVC so the whole roofline looks as clean as the windows below.</p>
+        </article>
+        <article class="svc reveal">
+          <div class="ic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></div>
+          <h3>Regular Rounds</h3>
+          <p>4 or 8-weekly window cleaning kept on a simple schedule — one text the night before, sorted every time.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- BOOKING BUILDER -->
+  <section id="booking" class="book">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="kicker">Instant enquiry</span>
+        <h2>Build your booking in seconds.</h2>
+        <p>Tell us what you need and your property type, and send it straight through — we'll reply with a fixed quote.</p>
+      </div>
+      <div class="bb-card reveal">
+        <div class="bb-step">
+          <div class="lbl"><i>1</i> What do you need?</div>
+          <div class="opts" role="radiogroup" aria-label="Service">
+            <div class="opt"><input type="radio" name="svc" id="sv1" value="Window cleaning" checked><label for="sv1">Window cleaning</label></div>
+            <div class="opt"><input type="radio" name="svc" id="sv2" value="Gutter cleaning"><label for="sv2">Gutter cleaning</label></div>
+            <div class="opt"><input type="radio" name="svc" id="sv3" value="Both windows &amp; gutters"><label for="sv3">Both</label></div>
+          </div>
+        </div>
+        <div class="bb-step">
+          <div class="lbl"><i>2</i> Property type</div>
+          <div class="opts four" role="radiogroup" aria-label="Property type">
+            <div class="opt"><input type="radio" name="prop" id="pr1" value="Terraced" checked><label for="pr1">Terraced</label></div>
+            <div class="opt"><input type="radio" name="prop" id="pr2" value="Semi-detached"><label for="pr2">Semi</label></div>
+            <div class="opt"><input type="radio" name="prop" id="pr3" value="Detached"><label for="pr3">Detached</label></div>
+            <div class="opt"><input type="radio" name="prop" id="pr4" value="Bungalow"><label for="pr4">Bungalow</label></div>
+          </div>
+        </div>
+        <div class="bb-step">
+          <div class="lbl"><i>3</i> How often?</div>
+          <div class="opts" role="radiogroup" aria-label="Frequency">
+            <div class="opt"><input type="radio" name="freq" id="fr1" value="One-off" checked><label for="fr1">One-off</label></div>
+            <div class="opt"><input type="radio" name="freq" id="fr2" value="Every 4 weeks"><label for="fr2">Every 4 weeks</label></div>
+            <div class="opt"><input type="radio" name="freq" id="fr3" value="Every 8 weeks"><label for="fr3">Every 8 weeks</label></div>
+          </div>
+        </div>
+        <div class="bb-out">
+          <p id="bbsum"><b>Window cleaning</b> for a <b>terraced</b> home, <b>one-off</b>.</p>
+        </div>
+        <a href="#contact" class="btn btn-green" id="bbCta">Continue to quote →</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- GUTTER FEATURE -->
+  <section id="gutters" class="feature">
+    <div class="wrap feat-grid">
+      <div class="feat-img reveal"><img src="assets/guttersucker.jpg" alt="Gutters cleared using the GutterSucker system"></div>
+      <div class="reveal">
+        <span class="kicker">Gutter cleaning</span>
+        <h2>Blocked gutters, cleared from the ground.</h2>
+        <p>Moss, leaves and silt in your gutters cause damp, leaks and overflow. We clear them with a powerful GutterSucker vacuum system — safely from the ground, with a camera to show you the finished result.</p>
+        <ul>
+          <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M20 6L9 17l-5-5"/></svg> No ladders on your roofline</li>
+          <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M20 6L9 17l-5-5"/></svg> Before-and-after camera footage</li>
+          <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M20 6L9 17l-5-5"/></svg> Debris bagged and taken away</li>
+        </ul>
+        <a href="#booking" class="btn btn-blue" style="margin-top:1.6rem">Book a gutter clear →</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- GALLERY -->
+  <section id="gallery">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="kicker">Recent work</span>
+        <h2>Real results, around Teesside.</h2>
+      </div>
+      <div class="gal">
+        <figure class="reveal"><img src="assets/w1.jpg" alt="Gutter cleaning before clearing" loading="lazy"></figure>
+        <figure class="reveal"><img src="assets/w2.jpg" alt="Gutter line being cleared of debris" loading="lazy"></figure>
+        <figure class="reveal"><img src="assets/w3.jpg" alt="Cleared gutter result" loading="lazy"></figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="contact">
+    <div class="wrap">
+      <div class="sec-head left reveal">
+        <span class="kicker">Get a quote</span>
+        <h2>Let's get your home sparkling.</h2>
+      </div>
+      <div class="c-grid">
+        <form class="reveal" id="book-form" novalidate>
+          <div class="formnote" id="formnote">Thanks — your enquiry is ready. We'll reply with a fixed quote and when we can fit you in.</div>
+          <div class="row2">
+            <div class="fld"><label for="n">Name</label><input id="n" name="name" type="text" required placeholder="Your name"></div>
+            <div class="fld"><label for="p">Phone</label><input id="p" name="phone" type="tel" required placeholder="Mobile number"></div>
+          </div>
+          <div class="row2">
+            <div class="fld"><label for="pc">Postcode</label><input id="pc" name="postcode" type="text" placeholder="e.g. TS17"></div>
+            <div class="fld"><label for="s">Service</label>
+              <select id="s" name="service"><option>Window cleaning</option><option>Gutter cleaning</option><option>Both windows &amp; gutters</option><option>Fascias &amp; soffits</option><option>Not sure — advise me</option></select>
+            </div>
+          </div>
+          <div class="fld"><label for="m">Details</label><textarea id="m" name="message" rows="3" placeholder="Property type, how often, anything else…"></textarea></div>
+          <button type="submit" class="btn btn-green" style="width:100%;justify-content:center">Request my quote</button>
+          <p style="text-align:center;margin-top:.8rem;font-size:.84rem;color:rgba(220,232,243,.7)">Or call / text <a href="tel:+447377354922" style="color:var(--aqua);font-weight:700">07377 354922</a></p>
+        </form>
+
+        <div class="c-info reveal">
+          <div class="ci"><div class="ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg></div><div><b>Based in</b><span>The Rings, Ingleby Barwick — covering Teesside</span></div></div>
+          <div class="ci"><div class="ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.9.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg></div><div><b>Call or text</b><a href="tel:+447377354922">07377 354922</a></div></div>
+          <div class="ci"><div class="ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg></div><div><b>Facebook</b><a href="https://www.facebook.com/people/SA-Window-Gutters-cleaning/61560584759885/" target="_blank" rel="noopener">SA Window &amp; Gutters cleaning</a></div></div>
+          <div class="ci"><div class="ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6L9 17l-5-5"/></svg></div><div><b>Since 2012</b><span>A trusted local round, 100% recommended</span></div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="f-top">
+      <div>
+        <span class="brand"><span class="logo"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="4" y="3" width="16" height="18" rx="1"/><path d="M12 3v18M4 12h16"/></svg></span><span class="bt"><b>SA Window &amp; Gutters</b><span style="color:var(--aqua)">Cleaning · Est. 2012</span></span></span>
+        <p>Professional window and gutter cleaning in Ingleby Barwick and across Teesside.</p>
+      </div>
+      <div class="f-cols">
+        <div class="f-col"><h5>Services</h5><a href="#services">Window cleaning</a><a href="#services">Gutter cleaning</a><a href="#services">Fascias &amp; soffits</a><a href="#services">Regular rounds</a></div>
+        <div class="f-col"><h5>Area</h5><span>Ingleby Barwick</span><span>Teesside</span></div>
+        <div class="f-col"><h5>Contact</h5><a href="tel:+447377354922">07377 354922</a><a href="#booking">Get a quote</a></div>
+      </div>
+    </div>
+    <div class="f-bottom">
+      <span>© 2026 SA Window &amp; Gutters Cleaning. Established 2012.</span>
+      <span>Ingleby Barwick, Teesside</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var nav=document.getElementById('nav');
+  var onScroll=function(){nav.classList.toggle('scrolled',window.scrollY>12)};onScroll();
+  window.addEventListener('scroll',onScroll,{passive:true});
+
+  var sheet=document.getElementById('msheet');
+  document.getElementById('burger').addEventListener('click',function(){sheet.classList.add('on')});
+  document.getElementById('mclose').addEventListener('click',function(){sheet.classList.remove('on')});
+  document.querySelectorAll('.mlink').forEach(function(a){a.addEventListener('click',function(){sheet.classList.remove('on')})});
+
+  var sum=document.getElementById('bbsum');
+  function val(n){var el=document.querySelector('input[name="'+n+'"]:checked');return el?el.value.replace('&amp;','&'):''}
+  function render(){
+    sum.innerHTML='<b>'+val('svc')+'</b> for a <b>'+val('prop').toLowerCase()+'</b> home, <b>'+val('freq').toLowerCase()+'</b>.';
+  }
+  document.querySelectorAll('input[name="svc"],input[name="prop"],input[name="freq"]').forEach(function(el){el.addEventListener('change',render)});
+  render();
+
+  document.getElementById('bbCta').addEventListener('click',function(){
+    var sel=document.getElementById('s'),want=val('svc');
+    for(var i=0;i<sel.options.length;i++){if(sel.options[i].text.replace('&amp;','&')===want){sel.selectedIndex=i;break;}}
+    document.getElementById('m').value=val('svc')+' · '+val('prop')+' · '+val('freq')+'.';
+  });
+
+  var form=document.getElementById('book-form');
+  form.addEventListener('submit',function(e){
+    e.preventDefault();
+    if(!form.checkValidity()){form.reportValidity();return;}
+    document.getElementById('formnote').classList.add('on');
+    form.querySelector('button[type="submit"]').textContent='Enquiry sent — we’ll be in touch';
+    document.getElementById('formnote').scrollIntoView({behavior:'smooth',block:'center'});
+  });
+
+  var io=new IntersectionObserver(function(es){es.forEach(function(en){if(en.isIntersecting){en.target.classList.add('in');io.unobserve(en.target)}})},{threshold:.12,rootMargin:'0px 0px -40px'});
+  document.querySelectorAll('.reveal').forEach(function(el){io.observe(el)});
+})();
+</script>
+</body>
+</html>
